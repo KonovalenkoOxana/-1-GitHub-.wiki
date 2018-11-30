@@ -2,7 +2,7 @@
 <html>
  <head>
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  //<title>Лабораторная работа №1 "GitHub"</title>
+ 
  </head>
  <body>
   <h1>GitHub</h1>
